@@ -136,7 +136,7 @@ A partly working feature gets partial marks. If something is incomplete, submit 
 |---|---:|
 | Your PR: how your code works and why you wrote it that way | 6 |
 | Your dashboard assignments | 4 |
-| Concepts from the whole syllabus | 5 |
+| Concepts from the whole Term 2 syllabus | 5 |
 | **Total** | **15** |
 
 ## Viva
@@ -145,15 +145,20 @@ The viva takes place **after the winter vacation**. Keep your PR and your dashbo
 
 ### Topics to revise
 
-| Area | Topics |
-|---|---|
-| **HTML** | Semantic tags, lists, tables, forms |
-| **CSS** | Selectors, box model, Flexbox, Grid, media queries, positions, transitions, animations |
-| **JavaScript basics** | Variables, operators, conditionals, loops, functions, arrays, objects |
-| **How JavaScript works** | Execution context, callbacks, higher-order functions |
-| **DOM and events** | Selecting and creating elements, event listeners, event lifecycle, event delegation |
-| **Browser storage** | Local Storage, `JSON.stringify`, `JSON.parse` |
-| **Async JavaScript** | Timers, file handling with callbacks, promises, `async`/`await` |
+The viva follows the Term 2 syllabus:
+
+| Classes | Area | What to revise |
+|---|---|---|
+| 0 | **Functional programming** | Callbacks, higher-order functions, `map`, `filter`, `reduce` |
+| 1 | **Introduction to DOM** | The DOM tree, selecting, creating, updating and removing elements |
+| 2 | **Events and event handling** | `addEventListener`, the event object, `preventDefault`, input, keyboard, click and submit events |
+| 3–7 | **DOM project and Build Day** | Task Management App: rendering from data, modals, forms, create/edit/delete, search and filter, Local Storage |
+| 8 | **Event propagation** | Capturing, target and bubbling phases, `stopPropagation` |
+| 9 | **Event delegation** | `event.target`, handling many or newly added elements with one listener, where it is useful |
+| 10 | **Async programming: callbacks** | Synchronous and asynchronous code, timers, callback hell |
+| 11 | **Async programming: promises** | Promise states, `then`, `catch`, `finally`, chaining |
+| 12–13 | **Async programming: `async`/`await`** | `try`/`catch`, converting promise chains, predicting output order |
+| 14 | **Real-time weather app** | Calling an API with `fetch`, reading JSON, showing loading and error states |
 
 ### Sample questions
 
@@ -172,10 +177,12 @@ The viva takes place **after the winter vacation**. Keep your PR and your dashbo
 
 **From the syllabus**
 
-- When would you use Grid instead of Flexbox?
-- What is the difference between `let`, `const` and `var`?
-- What is event delegation, and why is it useful?
-- How is `async`/`await` related to promises?
+- What is a higher-order function? Where did you use one in your project?
+- What is the difference between event bubbling and capturing?
+- What is event delegation? How could you use it for the Edit and Delete buttons on tickets?
+- What is callback hell, and how do promises help?
+- How is `async`/`await` related to promises, and how do you handle errors with it?
+- In the weather app, what happens between searching for a city and seeing its weather? What if the request fails?
 
 These are examples, not the full list.
 
